@@ -1,6 +1,6 @@
 {
   "name": "pinia-plugin-store",
-  "version": "4.0.1",
+  "version": "4.1.0",
   "description": "pinia plugin store",
   "type": "module",
   "main": "dist/index.js",
@@ -22,23 +22,21 @@
     "build": "tsdown -c tsdown.config.ts"
   },
   "dependencies": {
-    "pinia": "^4.0.2"
+    "pinia": "^4.1.1"
   },
   "devDependencies": {
-    "@types/crypto-js": "^4.2.2",
-    "@types/node": "^26.1.1",
-    "@vitejs/plugin-vue": "^6.0.8",
-    "@vitejs/plugin-vue-jsx": "^5.1.6",
-    "@vue/test-utils": "^2.4.11",
-    "crypto-js": "^4.2.0",
-    "happy-dom": "^20.10.6",
-    "oxfmt": "^0.59.0",
-    "oxlint": "^1.74.0",
-    "oxlint-tsgolint": "^0.24.0",
-    "tsdown": "^0.22.8",
-    "tslib": "^2.8.1",
-    "typescript": "^7.0.2",
-    "vitest": "^4.1.10"
+    "@types/node": "^26.6.12",
+    "@vitejs/plugin-vue": "^6.1.2",
+    "@vitejs/plugin-vue-jsx": "^5.1.8",
+    "@vue/test-utils": "^2.6.0",
+    "happy-dom": "^21.0.4",
+    "oxfmt": "^0.83.0",
+    "oxlint": "^1.98.0",
+    "oxlint-tsgolint": "^7.1.2000",
+    "tsdown": "^0.23.11",
+    "tslib": "^2.9.1",
+    "typescript": "^7.1.2",
+    "vitest": "^5.1.2"
   },
   "author": "mivui",
   "license": "MIT",

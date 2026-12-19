@@ -1,5 +1,3 @@
-import Base64 from 'crypto-js/enc-base64';
-import Utf8 from 'crypto-js/enc-utf8';
 import { createPinia } from 'pinia';
 
 import { storePlugin } from '..';
@@ -7,11 +5,16 @@ import { storePlugin } from '..';
 const store = createPinia();
 
 function encrypt(value: string): string {
-  return Base64.stringify(Utf8.parse(value));
+  const bytes = new TextEncoder().encode(value);
+  let binary = '';
+  for (const b of bytes) binary += String.fromCharCode(b);
+  return btoa(binary);
 }
 
 function decrypt(value: string): string {
-  return Base64.parse(value).toString(Utf8);
+  const binary = atob(value);
+  const bytes = Uint8Array.from(binary, (c) => c.charCodeAt(0));
+  return new TextDecoder().decode(bytes);
 }
 
 const plugin = storePlugin({
